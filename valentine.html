@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be My Valentine</title>
+
+<style>
+
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at center, #330033, #0d001a);
+    font-family: Georgia, serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    padding: 25px;
+}
+
+h1 {
+    font-size: 10vw;
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px #ff4da6;
+}
+
+.message {
+    font-size: 4.2vw;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+button {
+    width: 80%;
+    max-width: 280px;
+    font-size: 4.5vw;
+    padding: 14px;
+    margin: 12px auto;
+    border-radius: 40px;
+    border: none;
+    cursor: pointer;
+    background-color: #ff4da6;
+    color: white;
+    display: block;
+    transition: 0.3s ease;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.response {
+    margin-top: 25px;
+    font-size: 5vw;
+    text-shadow: 0 0 15px #ff66cc;
+}
+
+@media (min-width: 600px) {
+    h1 { font-size: 48px; }
+    .message { font-size: 18px; }
+    button { font-size: 18px; }
+    .response { font-size: 22px; }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Nisarga. R</h1>
+
+    <div class="message">
+        Nisarga R,<br><br>
+
+        I Om Chawla, would sincerely like the blessing of yours, to have your presence and time for dinner on the wonderful evening of 14th February 2026... It would be my blessing, to have you as my Valentine 🙇🏻‍♂️🙇🏻‍♂️🙇🏻‍♂️<br><br>
+
+        Please do grace me with your time and presence...<br><br>
+
+        Time: 6:00 PM I pick you up...<br>
+        Duration: 7:00 to 9:30...<br>
+        Drop home: 10:30 or 10:45 tops...<br><br>
+
+        Please...
+    </div>
+
+    <button onclick="accept()">Yes</button>
+    <button id="noButton" onclick="convert()">No</button>
+
+    <div class="response" id="response"></div>
+
+</div>
+
+<script>
+
+function accept() {
+    document.getElementById("response").innerHTML =
+    "It is settled… 14th February 2026 belongs to us… 🌹";
+}
+
+function convert() {
+    const button = document.getElementById("noButton");
+    button.innerHTML = "Of course Yes";
+    button.onclick = accept;
+}
+
+</script>
+
+</body>
+</html>
